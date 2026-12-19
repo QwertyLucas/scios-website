@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scios Systems · SciosRE, a reading app for researchers</title>
+    <meta
+      name="description"
+      content="SciosRE is a desktop app for researchers: read papers with your notes beside them, see how an argument holds up, and ask questions across your whole library."
+    />
+    <link rel="canonical" href="https://scioslabs.com/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/sciosre-icon.png" />
+    <meta name="theme-color" content="#0b0c0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scioslabs.com/" />
+    <meta property="og:title" content="SciosRE by Scios Systems" />
+    <meta property="og:description" content="Read closely. Think across papers. A desktop app for researchers." />
+    <meta property="og:image" content="https://scioslabs.com/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <nav class="top-inner" aria-label="Main">
+        <a class="wordmark" href="#top" aria-label="Scios Systems, back to the top">Scios <span>Systems</span></a>
+        <div class="top-links">
+          <a href="#features">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a class="button small" href="#early-access">Get early access</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="pill">
+          <img src="img/sciosre-icon.png" alt="" width="20" height="20" />
+          <span><b>Scios<i>RE</i></b> · a desktop app for researchers</span>
+        </p>
+        <h1>Read closely.<br /><span>Think across papers.</span></h1>
+        <p class="lede">
+          SciosRE puts a clean page for your notes beside every paper, shows you how its argument holds together, and answers
+          questions across your whole library. The AI help comes from the Claude or Codex you already use, and your library
+          stays on your computer.
+        </p>
+        <div class="actions">
+          <a class="button" href="#early-access">Get early access</a>
+          <a class="button ghost" href="#features">See how it works</a>
+        </div>
+        <figure class="window hero-shot">
+          <img
+            src="img/folder-agent.webp"
+            width="2000"
+            height="1250"
+            alt="SciosRE's library: a folder of five papers on intermittent fasting, with the folder agent explaining where the papers agree and where they disagree, citing pages."
+          />
+        </figure>
+      </section>
+
+      <section id="features" class="features">
+        <article class="feature">
+          <div class="copy">
+            <p class="kicker">Map</p>
+            <h2>See how a paper's argument holds up</h2>
+            <p>
+              The Map tab lays out the main claim, the claims under it, the results that back them, and the assumptions the
+              authors leave unsaid. Weak spots are flagged, and a claim with nothing in the paper behind it says so.
+            </p>
+            <p>Click any point and the passage it came from lights up on the page.</p>
+          </div>
+          <figure class="window">
+            <img
+              src="img/map.webp"
+              width="1500"
+              height="1000"
+              loading="lazy"
+              alt="An argument map beside a paper, each point marked with the page it comes from."
+            />
+          </figure>
+        </article>
+
+        <article class="feature flip">
+          <div class="copy">
+            <p class="kicker">Read</p>
+            <h2>Your notes and your questions, beside the page</h2>
+            <p>
+              Highlight a passage and it lands in your notes under the right heading. Draw a box around a formula, a table or a
+              figure and ask what it means. The answer comes in the paper's chat, and the question stays pinned to that spot.
+            </p>
+            <p>Open several papers at once as tabs, each in its folder's colour.</p>
+          </div>
+          <figure class="window">
+            <img
+              src="img/ask-area.webp"
+              width="1500"
+              height="1000"
+              loading="lazy"
+              alt="A formula boxed on a paper's page, with the question about it and its answer in the chat beside the page."
+            />
+          </figure>
+        </article>
+
+        <article class="feature">
+          <div class="copy">
+            <p class="kicker">Across papers</p>
+            <h2>Line papers up side by side</h2>
+            <p>
+              Drop papers onto the Compare canvas and see what's new in each, how it works and where it stops, in one table.
+            </p>
+            <p>
+              Or ask a whole folder at once. The folder agent knows every paper in it, and tells you where they agree and where
+              they pull apart, with the page each point comes from.
+            </p>
+          </div>
+          <figure class="window">
+            <img
+              src="img/compare.webp"
+              width="1500"
+              height="1000"
+              loading="lazy"
+              alt="The Compare canvas: three papers in frames, and a table lining up what is new in each, how it works and its limits."
+            />
+          </figure>
+        </article>
+
+        <article class="feature flip">
+          <div class="copy">
+            <p class="kicker">Visualize</p>
+            <h2>A paper's story, told through its numbers</h2>
+            <p>
+              Visualize turns a paper's results into a short illustrated story: the headline numbers, charts drawn from its
+              tables, and a link back to the page each one came from.
+            </p>
+          </div>
+          <figure class="window">
+            <img
+              src="img/visualize.webp"
+              width="1500"
+              height="1000"
+              loading="lazy"
+              alt="A paper about street cooling told as a story, with its key numbers in cards and a link to the page they came from."
+            />
+          </figure>
+        </article>
+      </section>
+
+      <section class="more" aria-labelledby="more-title">
+        <h2 id="more-title">And the everyday things, done carefully</h2>
+        <ul class="grid">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
+            <h3>Find a paper</h3>
+            <p>Paste a title, some authors, a year or a link, even if you only half remember it.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-4.5L21 9l-9 4.5z" /><path d="M7 11v4.5c1.5 1.5 3 2 5 2s3.5-.5 5-2V11" /></svg>
+            <h3>Get into a new topic</h3>
+            <p>A reading list of the papers to start with, the ones that built on them, and where the field is now.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5a2 2 0 012-2h4l2 2h7a2 2 0 012 2v8a2 2 0 01-2 2h-13a2 2 0 01-2-2z" /><path d="M12 11v5M9.5 13.5L12 16l2.5-2.5" /></svg>
+            <h3>Works with Zotero</h3>
+            <p>Bring in a Zotero collection as a folder, and send a folder's papers back to one.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 10h14M5 14h9M5 18h6" /></svg>
+            <h3>Cite in a click</h3>
+            <p>A folder's reference list in APA, MLA, Chicago, IEEE or Harvard, or as BibTeX.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><circle cx="12" cy="12" r="8" /></svg>
+            <h3>Kernels</h3>
+            <p>Keep a question you're working on together with the papers it rests on, your notes and your to-dos.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 010 17z" class="fill" /></svg>
+            <h3>Twelve themes</h3>
+            <p>From the dark Original to light, warm rooms, including three made for colour blindness.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="privacy" class="privacy">
+        <div class="card">
+          <h2>Your library stays on your computer</h2>
+          <ul>
+            <li>
+              <h3>Kept on your machine</h3>
+              <p>Your papers, notes and highlights live in a database on your computer. There's no account to make.</p>
+            </li>
+            <li>
+              <h3>Your own AI, signed in as you</h3>
+              <p>AI help runs through the Claude Code or Codex already on your computer. SciosRE never sees your sign-in.</p>
+            </li>
+            <li>
+              <h3>Nothing watching</h3>
+              <p>No analytics, no tracking and no ads, in the app or on this site.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="early-access" class="cta">
+        <h2>SciosRE is still being built</h2>
+        <p>If you read a lot of papers and would like to try it early, write to us.</p>
+        <a class="button" href="mailto:hello@scioslabs.com?subject=SciosRE%20early%20access">hello@scioslabs.com</a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p><span class="wordmark small">Scios <span>Systems</span></span> © 2026</p>
+      <p><a href="mailto:hello@scioslabs.com">hello@scioslabs.com</a></p>
+    </footer>
+  </body>
+</html>
