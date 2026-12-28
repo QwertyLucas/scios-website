@@ -230,6 +230,12 @@ p {
   flex-wrap: wrap;
 }
 
+.needs {
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--tertiary-muted);
+}
+
 /* A screenshot sits in a window with the app's glass rim. */
 .window {
   margin: 0;

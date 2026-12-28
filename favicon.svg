@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3B3A8F"/>
-      <stop offset="1" stop-color="#6E56CF"/>
+      <stop offset="0" stop-color="#FFC46B"/>
+      <stop offset="1" stop-color="#FF9A5C"/>
     </linearGradient>
   </defs>
   <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bg)"/>
-  <path d="M300 300h300l124 124v300a40 40 0 0 1-40 40H300a40 40 0 0 1-40-40V340a40 40 0 0 1 40-40z" fill="#fff" opacity=".96"/>
-  <path d="M600 300v84a40 40 0 0 0 40 40h84" fill="#D9D3FF"/>
-  <circle cx="380" cy="560" r="34" fill="#6E56CF"/>
-  <circle cx="560" cy="500" r="34" fill="#6E56CF"/>
-  <circle cx="600" cy="660" r="34" fill="#6E56CF"/>
-  <path d="M380 560L560 500M380 560L600 660M560 500L600 660" stroke="#6E56CF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M300 300h300l124 124v300a40 40 0 0 1-40 40H300a40 40 0 0 1-40-40V340a40 40 0 0 1 40-40z" fill="#291C14" opacity=".94"/>
+  <path d="M600 300v84a40 40 0 0 0 40 40h84" fill="#5A3A26"/>
+  <circle cx="380" cy="560" r="34" fill="#FFB27A"/>
+  <circle cx="560" cy="500" r="34" fill="#FFB27A"/>
+  <circle cx="600" cy="660" r="34" fill="#FFB27A"/>
+  <path d="M380 560L560 500M380 560L600 660M560 500L600 660" stroke="#FFB27A" stroke-width="16" stroke-linecap="round"/>
 </svg>

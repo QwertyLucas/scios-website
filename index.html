@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Scios Systems · SciosRE, a reading app for researchers</title>
+    <title>Scios Labs · SciosRE, a reading app for researchers</title>
     <meta
       name="description"
       content="SciosRE is a desktop app for researchers: read papers with your notes beside them, see how an argument holds up, and ask questions across your whole library."
@@ -14,7 +14,7 @@
     <meta name="theme-color" content="#0b0c0f" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://scioslabs.com/" />
-    <meta property="og:title" content="SciosRE by Scios Systems" />
+    <meta property="og:title" content="SciosRE by Scios Labs" />
     <meta property="og:description" content="Read closely. Think across papers. A desktop app for researchers." />
     <meta property="og:image" content="https://scioslabs.com/img/og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -23,7 +23,7 @@
   <body>
     <header class="top">
       <nav class="top-inner" aria-label="Main">
-        <a class="wordmark" href="#top" aria-label="Scios Systems, back to the top">Scios <span>Systems</span></a>
+        <a class="wordmark" href="#top" aria-label="Scios Labs, back to the top">Scios <span>Labs</span></a>
         <div class="top-links">
           <a href="#features">Features</a>
           <a href="#privacy">Privacy</a>
@@ -48,6 +48,7 @@
           <a class="button" href="#early-access">Get early access</a>
           <a class="button ghost" href="#features">See how it works</a>
         </div>
+        <p class="needs">For the Mac. You'll need Claude Code or Codex installed, signed in with your own account.</p>
         <figure class="window hero-shot">
           <img
             src="img/folder-agent.webp"
@@ -70,13 +71,17 @@
             <p>Click any point and the passage it came from lights up on the page.</p>
           </div>
           <figure class="window">
-            <img
-              src="img/map.webp"
-              width="1500"
-              height="1000"
-              loading="lazy"
-              alt="An argument map beside a paper, each point marked with the page it comes from."
-            />
+            <!-- A short loop of the Map filling in and two clicks lighting up passages; the still for people who turn motion off. -->
+            <picture>
+              <source srcset="img/map.webp" media="(prefers-reduced-motion: reduce)" />
+              <img
+                src="img/map-clip.webp"
+                width="1400"
+                height="875"
+                loading="lazy"
+                alt="The argument map filling in beside a paper. Clicking a claim, then an unsaid assumption, lights up the passage each one came from."
+              />
+            </picture>
           </figure>
         </article>
 
@@ -170,8 +175,8 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><circle cx="12" cy="12" r="8" /></svg>
-            <h3>Kernels</h3>
-            <p>Keep a question you're working on together with the papers it rests on, your notes and your to-dos.</p>
+            <h3>A home for each question</h3>
+            <p>A Kernel keeps a question you're working on together with the papers it rests on, your notes and your to-dos.</p>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 010 17z" class="fill" /></svg>
@@ -203,13 +208,13 @@
 
       <section id="early-access" class="cta">
         <h2>SciosRE is still being built</h2>
-        <p>If you read a lot of papers and would like to try it early, write to us.</p>
+        <p>Scios Labs is a small team making SciosRE for people who read papers for a living. If that's you and you'd like to try it early, write to us.</p>
         <a class="button" href="mailto:hello@scioslabs.com?subject=SciosRE%20early%20access">hello@scioslabs.com</a>
       </section>
     </main>
 
     <footer class="foot">
-      <p><span class="wordmark small">Scios <span>Systems</span></span> © 2026</p>
+      <p><span class="wordmark small">Scios <span>Labs</span></span> © 2026</p>
       <p><a href="mailto:hello@scioslabs.com">hello@scioslabs.com</a></p>
     </footer>
   </body>

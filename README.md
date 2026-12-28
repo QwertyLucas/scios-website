@@ -1,6 +1,6 @@
 # scioslabs.com
 
-The Scios Systems website: one static page about SciosRE. Plain HTML and CSS, no build step.
+The Scios Labs website: one static page about SciosRE. Plain HTML and CSS, no build step.
 
 - `index.html`: the page. `styles.css`: its look, using the colours of SciosRE's Original theme.
 - `img/`: screenshots of the app (WebP) and the link-preview image (`og.jpg`).
